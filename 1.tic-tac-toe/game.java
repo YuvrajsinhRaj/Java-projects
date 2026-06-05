@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Geeks {
+public class Game {
 
     static String[] board;
     static String turn;
